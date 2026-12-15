@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Build outputs
+client/dist/
+dist/
+
+# Environment variables (use server/.env.example as template)
+.env
+server/.env
+client/.env
+
+# Runtime uploads (sample PDFs are generated automatically on startup/seed)
+server/uploads/*
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
